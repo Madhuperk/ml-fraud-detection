@@ -1,0 +1,13 @@
+venv/
+env/
+.conda/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+data/*.csv
+data/*.parquet
+models/*.joblib
+models/*.pkl
+.env
+.DS_Store
+Thumbs.db
