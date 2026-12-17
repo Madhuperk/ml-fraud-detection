@@ -7,6 +7,8 @@ __pycache__/
 data/*.csv
 data/*.parquet
 models/*.joblib
+models/*.joblib
+!models/paysim_*.joblib
 models/*.pkl
 .env
 .DS_Store
